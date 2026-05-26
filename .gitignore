@@ -1,0 +1,15 @@
+# Heavy, regeneratable artifacts (rebuild via notebook)
+embeddings.npy
+faiss.index
+bm25.pkl
+eess_sp_corpus.txt
+# Python / venv
+__pycache__/
+*.pyc
+.venv/
+.env
+# Jupyter
+.ipynb_checkpoints/
+# OS
+.DS_Store
+Thumbs.db
